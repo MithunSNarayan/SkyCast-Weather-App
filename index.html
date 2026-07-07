@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <title>SkyCast - Weather App</title>
+</head>
+
+<body>
+
+    <main class="main">
+
+        <h1 class="h1">SkyCast</h1>
+
+        <p class="subtitle">
+            Check the current weather of any city
+        </p>
+
+        <form class="form">
+
+            <label for="search" class="label">
+                Enter City Name
+            </label>
+
+            <input
+                type="text"
+                id="search"
+                name="search"
+                class="search"
+                placeholder="Example: Mysore"
+                autocomplete="off"
+                required
+            >
+
+        </form>
+
+        <div class="card d-none">
+
+            <img
+                src="https://via.placeholder.com/400x300"
+                class="time"
+                alt="Weather background"
+            >
+
+            <div class="icon">
+                <img src="" alt="Weather icon">
+            </div>
+
+            <div class="details">
+
+                <h2 class="h2 city">
+                    City Name
+                </h2>
+
+                <h3 class="h3 condition">
+                    Weather Condition
+                </h3>
+
+                <div class="temperature">
+
+                    <span>00.0</span>
+
+                    <span>&deg;C</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer class="footer">
+            <p>Weather information at your fingertips</p>
+        </footer>
+
+    </main>
+
+    <script src="js/forecast.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
